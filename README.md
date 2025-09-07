@@ -1,2 +1,3 @@
 # demo_1
-trying out git
+trying out git for the first timegit status
+
